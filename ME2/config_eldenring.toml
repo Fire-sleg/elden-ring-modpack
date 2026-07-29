@@ -39,9 +39,7 @@ loose_params = false
 # will have the modded file be loaded in the case of conflict. Some support for merging of params and potentially other assets is considered for
 # a future release.
 mods = [
-    { enabled = true, name = "Remove Erdtree", path = "mods/remove_erdtree" },
-    { enabled = true, name = "Reduced Textures", path = "mods/reduced_textures" },
-    { enabled = true, name = "Merged Clean + Potato Regulation", path = "mods/merged_performance" }
+    { enabled = true, name = "Merged Clean", path = "mods/merged_clean" }
 ]
 
 # When enabled, scylla hide will be injected into the game. This allows for antidebug measures in the game to be bypassed so that you can attach

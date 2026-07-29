@@ -6,10 +6,10 @@ setlocal EnableDelayedExpansion
 
 set "CONFIG_FILE=EROME2_config.txt"
 set "GAME_PATH="
-set "LAUNCH_BAT=launchmod_performance.bat"
+set "LAUNCH_BAT=launchmod_normal.bat"
 
 echo ========================================
-echo        ELDEN RING OPTIMIZED [ME2]
+echo        ELDEN RING NORMAL [ME2]
 echo ========================================
 echo.
 
@@ -24,7 +24,7 @@ if exist "%CONFIG_FILE%" (
 )
 
 :get_path
-echo Please select the folder containing the "launchmod_performance.bat" file using the file dialog...
+echo Please select the folder containing the "launchmod_normal.bat" file using the file dialog...
 echo.
 echo [INFO] Opening folder selection dialog...
 powershell -Command "Add-Type -AssemblyName System.Windows.Forms; $folder = New-Object System.Windows.Forms.FolderBrowserDialog; $folder.Description = 'Select ELDEN RING folder (should contain eldenring.exe)'; $folder.RootFolder = [System.Environment+SpecialFolder]::MyComputer; if($folder.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { Write-Output $folder.SelectedPath }" > temp_path.txt
