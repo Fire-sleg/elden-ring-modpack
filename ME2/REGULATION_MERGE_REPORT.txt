@@ -1,0 +1,86 @@
+Regulation merge report
+=======================
+
+Created: 2026-07-29
+
+Inputs:
+- Base clean regulation: merged_clean\merged_clean\regulation.bin
+- Potato regulation: ME2\mod\regulation.bin
+
+Outputs:
+- Normal profile: ME2\mods\merged_clean\regulation.bin
+- Performance profile: ME2\mods\merged_performance\regulation.bin
+
+SHA256:
+- merged_clean: 578D313FF69D01F668B20F560F8B98C6CD24FF741517830CC4B9FAB85AC1699D
+- merged_performance: 424E917B40987962B7084086E9A238E191CEBE6BFD76870649EC7C168757F673
+- potato source: 9F08D41A65E3DAAFA06466857EF48CA4F7D856221A50723F707DEF5C9B6E036C
+
+Result:
+- Potato changed params detected: 62
+- Param-level conflicts with merged_clean: 0
+- Verification after repack: 62/62 potato params matched, 0 mismatches, 194 params total
+
+Potato params copied into performance regulation:
+- AssetMaterialSfxParam.param
+- BaseChrSelectMenuParam.param
+- BudgetParam.param
+- CutsceneGparamTimeParam.param
+- CutsceneGparamWeatherParam.param
+- CutsceneMapIdParam.param
+- CutsceneWeatherOverrideGparamConvertParam.param
+- EnemyCommonParam.param
+- FeTextEffectParam.param
+- FinalDamageRateParam.param
+- FootSfxParam.param
+- GameSystemCommonParam.param
+- GestureParam.param
+- GraphicsCommonParam.param
+- GraphicsConfig.param
+- GrassLodRangeParam.param
+- HitEffectSeParam.param
+- HitEffectSfxConceptParam.param
+- HitEffectSfxParam.param
+- HitMtrlParam.param
+- KnockBackParam.param
+- LoadBalancerNewDrawDistScaleParam_ps5.param
+- LoadBalancerNewDrawDistScaleParam_win64.param
+- LoadBalancerNewDrawDistScaleParam_xb1.param
+- LoadBalancerNewDrawDistScaleParam_xb1x.param
+- LoadBalancerNewDrawDistScaleParam_xss.param
+- LoadBalancerNewDrawDistScaleParam_xsx.param
+- MapGridCreateHeightDetailLimitInfo.param
+- MapNameTexParam.param
+- MenuCommonParam.param
+- MenuOffscrRendParam.param
+- MimicryEstablishmentTexParam.param
+- NetworkMsgParam.param
+- NetworkParam.param
+- NpcAiBehaviorProbability.param
+- PartsDrawParam.param
+- PlayerCommonParam.param
+- PostureControlParam_WepLeft.param
+- PostureControlParam_WepRight.param
+- RandomAppearParam.param
+- RoleParam.param
+- SeMaterialConvertParam.param
+- SfxBlockResShareParam.param
+- SoundAutoReverbEvaluationDistParam.param
+- SpeedtreeParam.param
+- ThrowDirectionSfxParam.param
+- WeatherLotTexParam.param
+- WeatherLotTexParam_m61.param
+- WeatherParam.param
+- WepAbsorpPosParam.param
+- WetAspectParam.param
+- WwiseValueToStrParam_BgmBossChrIdConv.param
+- WwiseValueToStrParam_EnvPlaceType.param
+- WwiseValueToStrParam_Switch_AttackStrength.param
+- WwiseValueToStrParam_Switch_DamageAmount.param
+- WwiseValueToStrParam_Switch_DeffensiveMaterial.param
+- WwiseValueToStrParam_Switch_GrassHitType.param
+- WwiseValueToStrParam_Switch_HitStop.param
+- WwiseValueToStrParam_Switch_PlayerEquipmentBottoms.param
+- WwiseValueToStrParam_Switch_PlayerEquipmentTops.param
+- WwiseValueToStrParam_Switch_PlayerShoes.param
+- WwiseValueToStrParam_Switch_PlayerVoiceType.param

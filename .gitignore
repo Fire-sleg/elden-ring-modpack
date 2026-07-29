@@ -1,0 +1,51 @@
+# Vanilla Elden Ring payload and Steam/EAC files
+Data*.bdt
+Data*.bhd
+DLC.bdt
+DLC.bhd
+sd/
+movie/
+movie_dlc/
+EasyAntiCheat/
+crashdumps/
+
+# Root game binaries and third-party runtime files
+/*.exe
+/*.dll
+/*.so
+/*.original
+/steam_appid.txt
+/regulation.bin
+
+# Local tools, launch state, logs, and archives
+EROME2_config.txt
+/*.log
+/*.zip
+/*.7z
+/*.rar
+*.tmp
+temp_path.txt
+/anti_cheat_toggler*
+/merged_clean/
+/SeamlessCoop/
+
+# Keep root launchers and parameter notes tracked
+!ERO*.bat
+!*.CSV
+
+# ModEngine2 profile files to track
+!ME2/
+ME2/temp_path.txt
+ME2/modengine2/logs/
+
+# Old standalone potato regulation source is kept on disk, but the active
+# performance profile uses ME2/mods/merged_performance/regulation.bin.
+ME2/mod/
+
+# Seamless/mod crash dumps and generated logs
+ME2/SeamlessCoop/crashpad/reports/
+ME2/SeamlessCoop/*.log
+
+# Working folders created by tooling
+.codex_*/
+.dotnet/

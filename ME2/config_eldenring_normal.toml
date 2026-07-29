@@ -1,0 +1,16 @@
+[modengine]
+debug = false
+external_dlls = [
+    "SeamlessCoop/ersc.dll"
+]
+
+[extension.mod_loader]
+enabled = true
+loose_params = false
+
+mods = [
+    { enabled = true, name = "Merged Clean", path = "mods/merged_clean" }
+]
+
+[extension.scylla_hide]
+enabled = false

@@ -1,0 +1,18 @@
+[modengine]
+debug = false
+external_dlls = [
+    "SeamlessCoop/ersc.dll"
+]
+
+[extension.mod_loader]
+enabled = true
+loose_params = false
+
+mods = [
+    { enabled = true, name = "Remove Erdtree", path = "mods/remove_erdtree" },
+    { enabled = true, name = "Reduced Textures", path = "mods/reduced_textures" },
+    { enabled = true, name = "Merged Clean + Potato Regulation", path = "mods/merged_performance" }
+]
+
+[extension.scylla_hide]
+enabled = false
